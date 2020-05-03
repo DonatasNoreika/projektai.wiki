@@ -29,3 +29,5 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 * Klientas (ryšys su res.partner)
 * Projektas (ryšys su projekto objektu)
 * Statusas (selection laukas, pasirenkamos formos head)
+### 
+* Galimybė atsispausdinti sąskaitą (PDF reportas)
