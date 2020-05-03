@@ -1,5 +1,3 @@
-Programa, kurią kursime šio kurso metu:
-
 Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtus darbus, klientą, vadovą, darbuotojus, sąskaitas. Galima atsispausdinti sąskaitas, projekto informaciją, išsiųsti ją el. paštu darbuotojams.
 
 ## Objektai:
