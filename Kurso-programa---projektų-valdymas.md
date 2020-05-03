@@ -16,3 +16,13 @@ Programa, kurią kursime šio kurso metu:
 
 * Galimybė atsispausdinti projekto info (PDF reportas)
 * Galimybė išsiųsti projekto info priskirtiems darbuotojams el. pašto (mygtukas formos head)
+
+### Darbas
+* Pavadinimas
+* Projektas (ryšys su projekto objektu)
+
+### Sąskaita
+* Pavadinimas
+* Klientas (ryšys su res.partner)
+* Projektas (ryšys su projekto objektu)
+* Statusas (selection laukas, pasirenkamos formos head)
