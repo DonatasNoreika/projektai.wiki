@@ -1,1 +1,1 @@
-[https://github.com/DonatasNoreika/projektai/wiki/1-pamoka](1 pamoka)
+[1 pamoka](https://github.com/DonatasNoreika/projektai/wiki/1-pamoka)
