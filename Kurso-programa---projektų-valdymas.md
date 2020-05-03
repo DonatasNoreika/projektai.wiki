@@ -15,7 +15,7 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 * Sąskaitos (ryšys su sąskaitų objektu)
 * Statusas (selection laukas, pasirenkamos formos head)
 * Darbuotojų procentas (skaičius, atvaizduojamas kaip juosta)
-# 
+###
 * Galimybė atsispausdinti projekto info (PDF reportas)
 * Galimybė išsiųsti projekto info priskirtiems darbuotojams el. pašto (mygtukas formos head)
 
