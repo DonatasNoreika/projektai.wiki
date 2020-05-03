@@ -1,0 +1,20 @@
+### Įžanga
+
+### Diegimas
+[https://www.odoo.com/documentation/13.0/setup/install.html#id4](https://www.odoo.com/documentation/13.0/setup/install.html#id4)
+
+2 diegimo būdai:
+* Instaliacinis failas (Packaged installer)
+* Šaltinio (GIT) diegimas ir paleidimas PyCharm programoje (Source install)
+
+### PyCharm nustatymas
+
+### Pirmojo modulio sukūrimas
+
+# Užduotis
+* Įsidiegti Odoo (geriau - antras būdas, source install)
+* Susikonfiguruoti Odoo paleidimą PyCharm programoje
+* Pradėti kurti šio kurso programą:
+1. Sukurti modelio katalogą, aprašyti manifest failą.
+2. Jame sukurti paketą models ir jame sukurti failą su projekto klase.
+3. Jame sukurti paketą views ir jame sukurti failą su projekto meniu ir .
