@@ -1,0 +1,13 @@
+Programa, kurią kursime šio kurso metu:
+
+## Objektai:
+
+### Projektas
+* Pavadinimas
+* Pradžios data (automatiškai priskiriama šiandienos data)
+* Pabaigos data
+* Klientas (ryšys su res.partner)
+* Vadovas (ryšys su hr.employee)
+* Darbuotojai (ryšys su hr.employee)
+* Darbai (ryšys su darbo objektu)
+* Sąskaitos (ryšys su sąskaitų objektu)
