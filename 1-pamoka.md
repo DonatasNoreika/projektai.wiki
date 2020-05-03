@@ -10,6 +10,7 @@
 ### PyCharm nustatymas
 
 ### Pirmojo modulio sukūrimas
+[https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module](https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module)
 
 # Užduotis
 * Įsidiegti Odoo (geriau - antras būdas, source install)
