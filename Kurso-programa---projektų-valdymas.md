@@ -18,6 +18,7 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 ###
 * Galimybė atsispausdinti projekto info (PDF reportas)
 * Galimybė išsiųsti projekto info priskirtiems darbuotojams el. pašto (mygtukas formos head)
+* Viewai: form, tree, calendar, graph, kanban, pivot
 
 ### Darbas
 * Pavadinimas
