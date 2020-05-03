@@ -11,3 +11,8 @@ Programa, kurią kursime šio kurso metu:
 * Darbuotojai (ryšys su hr.employee)
 * Darbai (ryšys su darbo objektu)
 * Sąskaitos (ryšys su sąskaitų objektu)
+* Statusas (selection laukas, pasirenkamos formos head)
+* Darbuotojų procentas (skaičius, atvaizduojamas kaip juosta)
+
+* Galimybė atsispausdinti projekto info (PDF reportas)
+* Galimybė išsiųsti projekto info priskirtiems darbuotojams el. pašto (mygtukas formos head)
