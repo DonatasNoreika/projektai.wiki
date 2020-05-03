@@ -14,6 +14,7 @@
 # Užduotis
 * Įsidiegti Odoo (geriau - antras būdas, source install)
 * Susikonfiguruoti Odoo paleidimą PyCharm programoje
+* Nusipiešti šio kurso programos duomenų bazės struktūrą (su SQL Power Architect).
 * Pradėti kurti šio kurso programą:
 1. Sukurti modelio katalogą, aprašyti manifest failą.
 2. Jame sukurti paketą models ir jame sukurti failą su projekto klase.
