@@ -12,6 +12,9 @@
 ### Pirmojo modulio sukūrimas
 [https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module](https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module)
 
+### Programa, kurią kursime šio kurso metu:
+
+
 # Užduotis
 * Įsidiegti Odoo (geriau - antras būdas, source install)
 * Susikonfiguruoti Odoo paleidimą PyCharm programoje
