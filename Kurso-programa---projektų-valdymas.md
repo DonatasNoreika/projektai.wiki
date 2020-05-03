@@ -1,5 +1,7 @@
 Programa, kurią kursime šio kurso metu:
 
+Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtus darbus, klientą, vadovą, darbuotojus, sąskaitas. Galima atsispausdinti sąskaitas, projekto informaciją, išsiųsti ją el. paštu darbuotojams.
+
 ## Objektai:
 
 ### Projektas
@@ -13,7 +15,7 @@ Programa, kurią kursime šio kurso metu:
 * Sąskaitos (ryšys su sąskaitų objektu)
 * Statusas (selection laukas, pasirenkamos formos head)
 * Darbuotojų procentas (skaičius, atvaizduojamas kaip juosta)
-*
+__
 * Galimybė atsispausdinti projekto info (PDF reportas)
 * Galimybė išsiųsti projekto info priskirtiems darbuotojams el. pašto (mygtukas formos head)
 
