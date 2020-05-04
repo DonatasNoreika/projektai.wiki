@@ -5,8 +5,6 @@
 [https://github.com/DonatasNoreika/projektai/wiki/Kurso-programa:-projekt%C5%B3-valdymas](https://github.com/DonatasNoreika/projektai/wiki/Kurso-programa:-projekt%C5%B3-valdymas)
 
 # Užduotis
-* Įsidiegti Odoo (geriau - antras būdas, source install)
-* Susikonfiguruoti Odoo paleidimą PyCharm programoje
 * Nusipiešti šio kurso programos duomenų bazės struktūrą (su SQL Power Architect).
 * Pradėti kurti šio kurso programą:
 1. Sukurti modelio katalogą, aprašyti manifest failą.
