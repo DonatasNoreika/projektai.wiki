@@ -6,13 +6,13 @@
 ### 1 pamoka
 * Pristatymas
 * diegimas (2 būdai),
+### 2 pamoka
 * minimalus modulis,
 * laukų tipai,
 * Ryšiai (many2one, Many2many, One2many), ryšių viewai
-### 2 pamoka
-* Viewai (form view, tree view, pivot, kanban, calendar, gannt, graph)
 * Teisės
 ### 3 pamoka
+* Viewai (form view, tree view, pivot, kanban, calendar, gannt, graph)
 * Paveldėjimas (py, view failų)
 * Default reikšmės ir skaičiuojami laukai (compute, depends, onchange, default su lambda)
 * Domains
