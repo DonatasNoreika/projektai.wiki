@@ -20,3 +20,7 @@ db_user = odoo
 db_password = odoo
 addons_path = C:\Users\Donoras\PycharmProjects\odoo13\addons,C:\Users\Donoras\PycharmProjects\odoo13_addons
 ```
+
+# Užduotis
+* Įsidiegti Odoo (geriau - antras būdas, source install)
+* Susikonfiguruoti Odoo paleidimą PyCharm programoje
