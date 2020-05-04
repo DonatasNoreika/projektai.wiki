@@ -1,3 +1,5 @@
+# Odoo kursas
+
 # Kurso planas (preliminarus):
 2 savaitės, 9 pamokos
 
