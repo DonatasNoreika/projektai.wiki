@@ -29,3 +29,7 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 * Statusas (selection laukas, pasirenkamos formos head)
 ### 
 * Galimybė atsispausdinti sąskaitą (PDF reportas)
+
+***
+
+[Atsakymas](https://github.com/DonatasNoreika/projektai)
