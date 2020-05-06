@@ -7,7 +7,7 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 * Pradžios data (automatiškai priskiriama šiandienos data)
 * Pabaigos data
 * Klientas (ryšys su res.partner)
-* Vadovas (ryšys su hr.employee)
+* Vadovas (ryšys su hr.employee) - leidžia priskirti tik vadovo statusą turintį darbuotoją
 * Darbuotojai (ryšys su hr.employee)
 * Darbai (ryšys su darbo objektu)
 * Sąskaitos (ryšys su sąskaitų objektu)
@@ -37,7 +37,7 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 
 ### Darbuotojas (paveldėtas modelis hr.employee)
 * Į puslapį "Projektai" pridėti lauką projektai (ryšys su projekto objektu)
-* Į puslapį "Projektai" pridėti lauką vadovas (kintamasis, ar jis yra vadovas, ar ne)
+* Į puslapį "Projektai" pridėti lauką vadovas (statusas, ar jis yra vadovas, ar ne)
 
 * Pridėti meniu Projects/Meniu/Employees
 
