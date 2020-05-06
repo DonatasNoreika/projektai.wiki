@@ -9,19 +9,20 @@
 ### 2 pamoka
 * minimalus modulis,
 * laukų tipai,
-* Ryšiai (many2one, Many2many, One2many), ryšių viewai
 * Teisės
 ### 3 pamoka
-* Viewai (form view, tree view, pivot, kanban, calendar, gannt, graph)
+* Viewai (form view, tree view)
+* Paieškos laukai
+* Ryšiai (many2one, Many2many, One2many), ryšių viewai
+### 4 pamoka
 * Paveldėjimas (py, view failų)
 * Default reikšmės ir skaičiuojami laukai (compute, depends, onchange, default su lambda)
+* Viewai (pivot, kanban, calendar, gannt, graph)
 * Domains
-* Validatoriai (model constraints)
-### 4 pamoka
 * Raportai
 * Statusai
+* Validatoriai (model constraints)
 ### 5 pamoka
-* Paieškos laukai
 * Vertimai
 ### 6 pamoka
 * Automatizacija, pašto siuntimas
