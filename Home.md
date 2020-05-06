@@ -24,16 +24,18 @@
 
 ### 6 pamoka
 * Viewai (pivot, kanban, calendar, gannt, graph)
-### 7 pamoka
 * Raportai
 
-### 8 pamoka
-* Wizardai?
-* Dashboardai?
-* Statusai
+### 7 pamoka
 * Vertimai
 * Automatizacija, pašto siuntimas
 * Mygtukai
+
+### 8 pamoka
+* Vedliai (wizards)
+* Dashboardai
+* Statusai
+
 * Failų prisegimas
 ### 9 pamoka
 * Testas, konsultacija, pabaigimas
