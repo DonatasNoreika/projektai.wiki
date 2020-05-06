@@ -30,6 +30,15 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 ### 
 * Galimybė atsispausdinti sąskaitą (PDF reportas)
 
+### Partneris (paveldėtas modelis res.partner)
+Pridėti papildomą puslapį, kuriame būtų nurodyti priskirti projektai
+Pridėti meniu Projects/Meniu/Partners
+
+### Darbuotojas (paveldėtas modelis hr.employee)
+Pridėti papildomą puslapį, kuriame būtų nurodyti:
+1. priskirti projektai; 2 boolean kintamasis, ar jis yra vadovas, ar ne
+Pridėti meniu Projects/Meniu/Partners
+
 ***
 
 [Atsakymas](https://github.com/DonatasNoreika/projektai)
