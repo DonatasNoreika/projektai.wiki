@@ -1,5 +1,5 @@
 # Temos iš oficialios dokumentacijos:
-[Paveldėjimas](https://www.odoo.com/documentation/13.0/howtos/backend.html#model-inheritance)
+[Paveldėjimas](https://www.odoo.com/documentation/13.0/howtos/backend.html#inheritance)
 
 [Domains](https://www.odoo.com/documentation/13.0/howtos/backend.html#domains)
 
