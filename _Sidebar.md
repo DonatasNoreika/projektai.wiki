@@ -1,7 +1,6 @@
 [Odoo kurso planas](https://github.com/DonatasNoreika/projektai/wiki)
 
-
-Kurso programa: projektų valdymas
+[Kurso programa: projektų valdymas](https://github.com/DonatasNoreika/projektai/wiki/Kurso-programa:-projekt%C5%B3-valdymas)
 
 [1 pamoka](https://github.com/DonatasNoreika/projektai/wiki/1-pamoka)
 
