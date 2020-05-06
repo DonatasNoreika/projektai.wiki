@@ -16,23 +16,25 @@
 * Ryšiai (many2one, Many2many, One2many), ryšių viewai
 ### 4 pamoka
 * Paveldėjimas (py, view failų)
-* Default reikšmės ir skaičiuojami laukai (compute, depends, onchange, default su lambda)
+* Domains
 
 ### 5 pamoka
-* Viewai (pivot, kanban, calendar, gannt, graph)
-* Domains
-* Raportai
-* Statusai
+* Default reikšmės ir skaičiuojami laukai (compute, depends, onchange, default su lambda)
 * Validatoriai (model constraints)
+
 ### 6 pamoka
-* Vertimai
-* Automatizacija, pašto siuntimas
-* Mygtukai
+* Viewai (pivot, kanban, calendar, gannt, graph)
 ### 7 pamoka
-* Failų prisegimas
+* Raportai
+
 ### 8 pamoka
 * Wizardai?
 * Dashboardai?
+* Statusai
+* Vertimai
+* Automatizacija, pašto siuntimas
+* Mygtukai
+* Failų prisegimas
 ### 9 pamoka
 * Testas, konsultacija, pabaigimas
 
