@@ -17,14 +17,15 @@
 ### 4 pamoka
 * Paveldėjimas (py, view failų)
 * Default reikšmės ir skaičiuojami laukai (compute, depends, onchange, default su lambda)
+
+### 5 pamoka
 * Viewai (pivot, kanban, calendar, gannt, graph)
 * Domains
 * Raportai
 * Statusai
 * Validatoriai (model constraints)
-### 5 pamoka
-* Vertimai
 ### 6 pamoka
+* Vertimai
 * Automatizacija, pašto siuntimas
 * Mygtukai
 ### 7 pamoka
