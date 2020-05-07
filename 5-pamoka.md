@@ -1,7 +1,5 @@
 # Temos iš oficialios dokumentacijos:
-[Paveldėjimas](https://www.odoo.com/documentation/13.0/howtos/backend.html#inheritance)
-
-[Domains](https://www.odoo.com/documentation/13.0/howtos/backend.html#domains)
+[Skaičiuojami laukai ir default reikšmės](https://www.odoo.com/documentation/13.0/howtos/backend.html#computed-fields-and-default-values)
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
