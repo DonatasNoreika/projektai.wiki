@@ -10,3 +10,6 @@ Pradėti kurti šio kurso programą:
 2. Jame sukurti paketą models ir jame sukurti failą su projekto klase.
 3. Jame sukurti paketą views ir jame sukurti failą su projekto meniu ir action.
 4. Jei reikia, sukurti teisių failą, kad vartotojui būtų matomi meniu.
+
+***
+[Atsakymas](https://github.com/DonatasNoreika/projektai_pamokomis)
