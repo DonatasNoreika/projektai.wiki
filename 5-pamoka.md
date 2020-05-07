@@ -3,7 +3,7 @@
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
-1. Į partnerio (res.partner) formą ir tree įdėti darbuotojų
+1. Į projekto (res.partner) formą ir tree įdėti priskirtų darbuotojų procentą (nuo bendro darbuotojo skaičiaus).
 
 
 ***
