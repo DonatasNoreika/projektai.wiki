@@ -11,3 +11,5 @@
 [4 pamoka](https://github.com/DonatasNoreika/projektai/wiki/4-pamoka)
 
 [5 pamoka](https://github.com/DonatasNoreika/projektai/wiki/5-pamoka)
+
+[6 pamoka](https://github.com/DonatasNoreika/projektai/wiki/6-paskaita)
