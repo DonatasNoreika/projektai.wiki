@@ -9,7 +9,7 @@
 * Tęsti kurti šio kurso programą:
 1. Padaryti papildomą vartotojų grupę, kuriai būtų leidžiama įrašyti, redaguoti, trinti projektų įrašus. Standartiškai vartotojams būtų leidžiama tik peržiūrėti projektus.
 2. Sukurti vedlį, kuris leistų daugeliui projektų priskirti daug darbuotojų.
-3. Sukurti vedlį, kuris leistų daugeliui projektų priskirti daug darbuotojų.
+3. Padaryti modulio vertimus į lietuvių kalbą.
 
 ***
 [Atsakymas](https://github.com/DonatasNoreika/projektai_pamokomis)
