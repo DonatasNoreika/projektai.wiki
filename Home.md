@@ -27,13 +27,13 @@
 * Viewai (pivot, kanban, calendar, gannt, graph)
 
 ### 6 pamoka
-* Raportai
-* Dashboardai
-
-### 7 pamoka
 * Teisės (grupės)
 * Vedliai (wizards)
 * Vertimai
+
+### 7 pamoka
+* Raportai
+* Dashboardai
 
 ### 8 pamoka
 * Automatizacija, pašto siuntimas
