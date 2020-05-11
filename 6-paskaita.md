@@ -3,7 +3,7 @@
 
 [Vedliai (wizards)](https://www.odoo.com/documentation/13.0/howtos/backend.html#wizards)
 
-[Vertimtai](https://www.odoo.com/documentation/13.0/howtos/backend.html#internationalization)
+[Vertimai](https://www.odoo.com/documentation/13.0/howtos/backend.html#internationalization)
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
