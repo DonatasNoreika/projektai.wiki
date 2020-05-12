@@ -75,19 +75,64 @@ session_read_all,session all,model_openacademy_session,,1,0,0,0
 document_manager,session manager,model_openacademy_document,,1,1,1,1
 ```
 
+El laiško siuntimas:
 
+Naujas failas mail_templates.xml:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+        <record id="openacademy_session_mail_template" model="mail.template">
+            <field name="name">Session information template</field>
+            <field name="email_from">${''}</field>
+            <field name="subject">Session ${object.name} Info</field>
+            <field name="email_to">${object.instructor_id.email}</field>
+            <field name="lang">${object.lang}</field>
+            <field name="model_id" ref="openacademy.model_openacademy_session"/>
+            <field name="report_template" ref="report_session"/>
+            <field name="auto_delete" eval="True"/>
+            <field name="body_html">
+            <![CDATA[
+            <p>Hello, ${(object.instructor_id.name)},
+            <br/><br/>
+            It's Info of your session ${(object.name)}.<br/></p>
 
-* Statusai
-* Automatizacija, pašto siuntimas
-* Mygtukai
-* Failų prisegimas
+            Greetings,<br/>
+            ${(object.name)}
+            ]]>
+            </field>
+        </record>
+    </data>
+</odoo>
+```
+openacademy.py faile, sesijos aprašyme:
+```python
+
+    def send_session_report(self):
+        # Find the e-mail template
+        template = self.env.ref('openacademy.openacademy_session_mail_template')
+        # You can also find the e-mail template like this:
+        # template = self.env['ir.model.data'].get_object('send_mail_template_demo', 'example_email_template')
+
+        # Send out the e-mail template to the user
+        self.env['mail.template'].browse(template.id).send_mail(self.id)
+```
+
+openacademy.xml faile, sesijos formos aprašyme:
+```xml
+        <field name="arch" type="xml">
+            <form string="Session Form">
+                <header>
+                    <button name="send_session_report" string="Send info to Instructor" type="object" class="oe_highlight" confirm="Send Session info to Instructor?"/>
+```
+
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
-1. Padaryti projekto informacijos PDF failo generavimą.
-2. Padaryti sąskaitos  PDF failo generavimą.
-3. Padaryti modulio valdymo skydą (dashboard).
-4. Susikurti atskirą programą, leidžiančią peržiūrėti ir kurti projektus.
+1. Pridėti statusus su paspaudžiamais mygtukais projektams ir sąskaitoms.
+2. Padaryti, kad prie projekto leistų prisegti pagrindinę nuotrauką.
+3. Padaryti, kad prie projekto leistų prisegti daug failų.
+4. Projekto formoje padaryti mygtuką, kurį nuspaudus, projekto vadovui būtų išsiunčiamas laiškas su projekto informacija.
 
 ***
 [Atsakymas](https://github.com/DonatasNoreika/projektai_pamokomis)
