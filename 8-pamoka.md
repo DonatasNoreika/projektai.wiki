@@ -1,3 +1,23 @@
+## Statuso įdėjimas
+
+openacademy.py faile, sesijos modelio aprašyme:
+```python
+    status = fields.Selection([
+        ('draft', "Draft"),
+        ('started', "Started"),
+        ('done', "Done"),
+        ('cancelled', "Cancelled"),
+    ], string="Progress", default='draft', translate=True)
+```
+
+openacademy.xml faile, sesijos formos aprašyme:
+```xml
+            <form string="Session Form">
+                <header>
+                    <field name="status" widget="statusbar" clickable="True"/>
+                </header>
+```
+
 * Statusai
 * Automatizacija, pašto siuntimas
 * Mygtukai
