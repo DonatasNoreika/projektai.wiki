@@ -18,7 +18,7 @@ openacademy.xml faile, sesijos formos aprašyme:
                 </header>
 ```
 
-## Nuotraukų prisegimas
+## Nuotraukos prisegimas ir atvaizdavimas
 openacademy.py faile, kurso modelio aprašyme:
 ```python
 image = fields.Binary("Image", attachment=True)
