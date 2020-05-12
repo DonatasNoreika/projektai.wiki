@@ -17,6 +17,19 @@ openacademy.xml faile, sesijos formos aprašyme:
                     <field name="status" widget="statusbar" clickable="True"/>
                 </header>
 ```
+
+## Nuotraukų prisegimas
+openacademy.py faile, kurso modelio aprašyme:
+```python
+image = fields.Binary("Image", attachment=True)
+```
+openacademy.xml faile, kurso formos aprašyme:
+```xml
+                <sheet>
+                    <field name="image" widget="image"/>
+                    <group string="General">
+```
+
 ## Failų prisegimas
 
 openacademy.py faile, sesijos modelio aprašyme:
