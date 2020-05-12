@@ -1,9 +1,7 @@
-# Temos iš oficialios dokumentacijos:
-[PDF failų generavimas (reports)](https://www.odoo.com/documentation/13.0/howtos/backend.html#reporting)
-
-[Valdymo skydas (dashboards)](https://www.odoo.com/documentation/13.0/howtos/backend.html#dashboards)
-
-[Odoo API](https://www.odoo.com/documentation/13.0/howtos/backend.html#webservices)
+* Statusai
+* Automatizacija, pašto siuntimas
+* Mygtukai
+* Failų prisegimas
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
