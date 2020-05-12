@@ -75,6 +75,8 @@ session_read_all,session all,model_openacademy_session,,1,0,0,0
 document_manager,session manager,model_openacademy_document,,1,1,1,1
 ```
 
+
+
 * Statusai
 * Automatizacija, pašto siuntimas
 * Mygtukai
