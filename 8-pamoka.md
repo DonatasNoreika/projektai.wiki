@@ -35,7 +35,7 @@ class SessionDocument(models.Model):
     project_id = fields.Many2one('openacademy.session')
 ```
 openacademy.xml faile, sesijos formos aprašyme:
-```python
+```xml
                     <field name="attendee_ids"/>
                     <notebook>
                         <page string="Documents">
