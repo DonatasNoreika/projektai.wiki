@@ -32,7 +32,7 @@ openacademy.xml faile, kurso formos aprašyme:
 
 ## Failų prisegimas
 
-openacademy.py faile, sesijos modelio aprašyme:
+openacademy.py faile, kurso modelio aprašyme:
 ```python
 document_ids = fields.One2many('openacademy.document', 'project_id', string='Documents')
 ```
@@ -42,27 +42,24 @@ class SessionDocument(models.Model):
     _name = 'openacademy.document'
 
     name = fields.Char(string='Filename')
-    file = fields.Binary(string=_('File'))
+    file = fields.Binary(string=_('File'), attachment=True)
     comment = fields.Text(string=_('Notes'))
 
     project_id = fields.Many2one('openacademy.session')
 ```
-openacademy.xml faile, sesijos formos aprašyme:
+openacademy.xml faile, kurso formos aprašyme:
 ```xml
-                    <field name="attendee_ids"/>
-                    <notebook>
                         <page string="Documents">
                             <group>
                                 <field name="document_ids" widget="one2many">
                                     <tree quick_create="true" editable="bottom">
-                                        <field name="name" invisible="1"/>
+                                        <field name="name"/>
                                         <field name="file" filename="name"/>
                                         <field name="comment"/>
                                     </tree>
                                 </field>
                             </group>
-                        </page>
-                    </notebook>
+                        </page>>
 ```
 
 views/ir.model.access.csv faile:
