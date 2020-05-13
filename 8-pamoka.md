@@ -57,9 +57,15 @@ openacademy.xml faile, kurso formos aprašyme:
                                         <field name="file" filename="name"/>
                                         <field name="comment"/>
                                     </tree>
+                                    <form>
+                                        <group>
+                                            <field name="file" filename="name"/>
+                                            <field name="comment"/>
+                                        </group>
+                                    </form>
                                 </field>
                             </group>
-                        </page>>
+                        </page>
 ```
 
 views/ir.model.access.csv faile:
