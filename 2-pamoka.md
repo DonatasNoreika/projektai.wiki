@@ -1,4 +1,4 @@
-### Pirmojo modulio sukūrimas
+### Pirmojo modulio sukūrimas (iki skyriaus [Basic Views](https://www.odoo.com/documentation/13.0/howtos/backend.html#basic-views))
 [https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module](https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module)
 
 ### Programa, kurią kursime šio kurso metu:
