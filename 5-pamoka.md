@@ -5,7 +5,7 @@
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
-1. Į projekto (res.partner) formą ir tree įdėti priskirtų darbuotojų procentą (nuo bendro darbuotojo skaičiaus). Jis turi būti atvaizduojamas kaip juosta.
+1. Į projekto formą ir tree įdėti priskirtų darbuotojų procentą (nuo bendro darbuotojo skaičiaus). Jis turi būti atvaizduojamas kaip juosta.
 2. Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
 
 ***
