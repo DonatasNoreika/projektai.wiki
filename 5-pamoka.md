@@ -11,7 +11,7 @@
 3. Padaryti, kad nustačius per mažą maksimalų kiekį arba priskyrus per daug darbuotojų, išmestų langą su klaida.
 4. Padaryti, kad neleistų priskirti per daug darbuotojų projektui (constraint).
 
-## Papildomi rodiniai (views):
+### Papildomi rodiniai (views):
 Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
 
 ***
