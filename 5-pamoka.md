@@ -5,12 +5,14 @@
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
+## Skaičiuojami laukai ir default reikšmės:
 1. Į projekto formą įdėti lauką, kuris nurodytų maksimalų prie projekto dirbančių darbuotojų sumą. 
 2. Taip pat įdėti priskirtų darbuotojų procentą (nuo bendro darbuotojo skaičiaus). Jis turi būti apskaičiuojamas automatiškai (panaudoti compute, depends) ir atvaizduojamas kaip juosta (progressbar, form ir tree viewuose).
 3. Padaryti, kad nustačius per mažą maksimalų kiekį arba priskyrus per daug darbuotojų, išmestų langą su klaida.
 4. Padaryti, kad neleistų priskirti per daug darbuotojų projektui (constraint).
 
-5. Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
+## Papildomi rodiniai (views):
+Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
 
 ***
 [Atsakymas](https://github.com/DonatasNoreika/projektai_pamokomis)
