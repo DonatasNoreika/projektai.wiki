@@ -17,9 +17,8 @@
 2. Atvaizduoti projektus kalendoriuje (jam reikės nurodyti pradžios ir pabaigos datą, spalvą parinkti pagal projekto vadovą (leader_id)).
 3. Sukurti boolean lauką active (default=True). Sukurti search įrašą, kuriame leisti ieškoti projektus pagal pavadinimą arba aprašymą. Įdėti filtrą, kuris atfiltruotų neaktyvius projektus. Taip pat įdėti du grupavimus: pagal projekto vadovą (leader_id) ir klientą.
 4. Sukurti lauką, kuris automatiškai paskaičiuotų projektui priskirtų darbuotojų skaičių. Sukurti grafiką (graph), kuris vizualizuotų, kiek darbuotojų dirba kiekviename projekte.
-
-Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
 5. Įdėti generuojamą ataskaitą apie projektus (pivot view).
+6. Sukurti norimo dizaino kanban view (pradėti nuo paprasčiausio, po to nuolat didinti stebint pakeitimus). Padaryti, kad jis būtų rodomas iš karto užėjus į projektus (o ne tree view).
 
 ***
 [Atsakymas](https://github.com/DonatasNoreika/projektai_pamokomis)
