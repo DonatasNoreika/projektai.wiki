@@ -16,6 +16,7 @@
 1. Pridėti lauką trukmė (duration), kuris būtų automatiškai paskaičiuojamas ir atnaujinamas pagal projekto pradžios ir pabaigos datas. Padaryti, kad projektai, kurių trukmė mažiau nei 30 dienų, būtų atvaizduojami mėlynai (decoration-info), o tų, kurių daugiau nei 90 - raudonai (decoration-danger).
 2. Atvaizduoti projektus kalendoriuje (jam reikės nurodyti pradžios ir pabaigos datą, spalvą parinkti pagal projekto vadovą (leader_id)).
 3. Sukurti boolean lauką active (default=True). Sukurti search įrašą, kuriame leisti ieškoti projektus pagal pavadinimą arba aprašymą. Įdėti filtrą, kuris atfiltruotų neaktyvius projektus. Taip pat įdėti du grupavimus: pagal projekto vadovą (leader_id) ir klientą.
+4. Sukurti lauką, kuris automatiškai paskaičiuotų projektui priskirtų darbuotojų skaičių. Sukurti grafiką (graph), kuris vizualizuotų, kiek darbuotojų dirba kiekviename projekte.
 
 Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
 
