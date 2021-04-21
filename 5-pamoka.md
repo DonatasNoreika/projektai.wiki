@@ -19,6 +19,7 @@
 4. Sukurti lauką, kuris automatiškai paskaičiuotų projektui priskirtų darbuotojų skaičių. Sukurti grafiką (graph), kuris vizualizuotų, kiek darbuotojų dirba kiekviename projekte.
 
 Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
+5. Įdėti generuojamą ataskaitą apie projektus (pivot view).
 
 ***
 [Atsakymas](https://github.com/DonatasNoreika/projektai_pamokomis)
