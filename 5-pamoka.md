@@ -13,6 +13,8 @@
 5. Padaryti, kad projekto vadovo (team leader) neleistų priskirti prie darbuotojų (išmestų klaidą, panaudoti python constraint).
 
 ### Papildomi rodiniai (views):
+1. Pridėti lauką trukmė, kuris būtų automatiškai paskaičiuojamas ir atnaujinamas pagal projekto pradžios ir pabaigos datas. Padaryti, kad projektai, kurių trukmė mažiau nei 30 dienų, būtų atvaizduojami mėlynai (decoration-info), o tų, kurių daugiau nei 90 - raudonai (decoration-danger).
+
 Projektui papildomai sukurti calendar, graph, kanban, pivot rodinius (views).
 
 ***
