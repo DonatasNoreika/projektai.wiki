@@ -1,7 +1,7 @@
 # Temos iš oficialios dokumentacijos:
-[Skaičiuojami laukai ir default reikšmės](https://www.odoo.com/documentation/13.0/howtos/backend.html#computed-fields-and-default-values)
+[Skaičiuojami laukai ir default reikšmės](https://www.odoo.com/documentation/14.0/howtos/backend.html#computed-fields-and-default-values)
 
-[Papildomi rodiniai (views)](https://www.odoo.com/documentation/13.0/howtos/backend.html#advanced-views)
+[Papildomi rodiniai (views)](https://www.odoo.com/documentation/14.0/howtos/backend.html#advanced-views)
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
