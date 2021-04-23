@@ -1,7 +1,7 @@
 # Temos iš oficialios dokumentacijos:
-[Paveldėjimas](https://www.odoo.com/documentation/13.0/howtos/backend.html#inheritance)
+[Paveldėjimas](https://www.odoo.com/documentation/14.0/howtos/backend.html#inheritance)
 
-[Domains](https://www.odoo.com/documentation/13.0/howtos/backend.html#domains)
+[Domains](https://www.odoo.com/documentation/14.0/howtos/backend.html#domains)
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
