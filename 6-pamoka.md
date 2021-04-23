@@ -1,9 +1,9 @@
 # Temos iš oficialios dokumentacijos:
-[Vartotojai, teisės](https://www.odoo.com/documentation/13.0/howtos/backend.html#security)
+[Vartotojai, teisės](https://www.odoo.com/documentation/14.0/howtos/backend.html#security)
 
-[Vedliai (wizards)](https://www.odoo.com/documentation/13.0/howtos/backend.html#wizards)
+[Vedliai (wizards)](https://www.odoo.com/documentation/14.0/howtos/backend.html#wizards)
 
-[Vertimai](https://www.odoo.com/documentation/13.0/howtos/backend.html#internationalization)
+[Vertimai](https://www.odoo.com/documentation/14.0/howtos/backend.html#internationalization)
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
