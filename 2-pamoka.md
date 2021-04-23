@@ -1,5 +1,5 @@
-### Pirmojo modulio sukūrimas (iki skyriaus [Basic Views](https://www.odoo.com/documentation/13.0/howtos/backend.html#basic-views))
-[https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module](https://www.odoo.com/documentation/13.0/howtos/backend.html#build-an-odoo-module)
+### Pirmojo modulio sukūrimas (iki skyriaus [Basic Views](https://www.odoo.com/documentation/14.0/howtos/backend.html#basic-views))
+[https://www.odoo.com/documentation/14.0/howtos/backend.html#build-an-odoo-module](https://www.odoo.com/documentation/14.0/howtos/backend.html#build-an-odoo-module)
 
 ### Programa, kurią kursime šio kurso metu:
 [https://github.com/DonatasNoreika/projektai/wiki/Kurso-programa:-projekt%C5%B3-valdymas](https://github.com/DonatasNoreika/projektai/wiki/Kurso-programa:-projekt%C5%B3-valdymas)
