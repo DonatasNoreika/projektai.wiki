@@ -1,9 +1,9 @@
 # Temos iš oficialios dokumentacijos:
-[PDF failų generavimas (reports)](https://www.odoo.com/documentation/13.0/howtos/backend.html#reporting)
+[PDF failų generavimas (reports)](https://www.odoo.com/documentation/14.0/howtos/backend.html#reporting)
 
-[Valdymo skydas (dashboards)](https://www.odoo.com/documentation/13.0/howtos/backend.html#dashboards)
+[Valdymo skydas (dashboards)](https://www.odoo.com/documentation/14.0/howtos/backend.html#dashboards)
 
-[Odoo API](https://www.odoo.com/documentation/13.0/howtos/backend.html#webservices)
+[Odoo API](https://www.odoo.com/documentation/14.0/howtos/backend.html#webservices)
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
