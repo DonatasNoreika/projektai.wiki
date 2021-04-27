@@ -80,7 +80,7 @@ document_manager,session manager,model_openacademy_document,,1,1,1,1
 
 ## El laiško siuntimas:
 
-Naujas failas mail_templates.xml:
+Naujas failas mail_templates.xml (nepamiršti jo nurodyti manifest faile!):
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
