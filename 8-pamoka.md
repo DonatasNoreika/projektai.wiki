@@ -78,7 +78,7 @@ session_read_all,session all,model_openacademy_session,,1,0,0,0
 document_manager,session manager,model_openacademy_document,,1,1,1,1
 ```
 
-El laiško siuntimas:
+## El laiško siuntimas:
 
 Naujas failas mail_templates.xml:
 ```xml
