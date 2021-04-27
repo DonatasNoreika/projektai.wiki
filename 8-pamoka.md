@@ -14,7 +14,7 @@ openacademy.xml faile, sesijos formos aprašyme:
 ```xml
             <form string="Session Form">
                 <header>
-                    <field name="status" widget="statusbar" clickable="True"/>
+                    <field name="status" widget="statusbar" options="{'clickable': '1'}"/>
                 </header>
 ```
 
