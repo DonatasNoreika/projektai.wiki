@@ -34,7 +34,7 @@ openacademy.xml faile, kurso formos aprašyme:
 
 openacademy.py faile, kurso modelio aprašyme:
 ```python
-document_ids = fields.One2many('openacademy.document', 'project_id', string='Documents')
+document_ids = fields.One2many('openacademy.document', 'course_id', string='Documents')
 ```
 openacademy.py faile, failo gale:
 ```python
@@ -45,7 +45,7 @@ class SessionDocument(models.Model):
     file = fields.Binary(string=_('File'), attachment=True)
     comment = fields.Text(string=_('Notes'))
 
-    project_id = fields.Many2one('openacademy.session')
+    course_id = fields.Many2one('openacademy.course')
 ```
 openacademy.xml faile, kurso formos aprašyme:
 ```xml
