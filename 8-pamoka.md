@@ -30,6 +30,13 @@ openacademy.xml faile, kurso formos aprašyme:
                     <group string="General">
 ```
 
+Nuotraukos prisegimas reporte:
+```xml
+                      <t t-if="doc.image">
+                        <span t-field="doc.image" t-options='{"widget": "image"}'/>
+                      </t>
+```
+
 ## Failų prisegimas
 
 openacademy.py faile, kurso modelio aprašyme:
