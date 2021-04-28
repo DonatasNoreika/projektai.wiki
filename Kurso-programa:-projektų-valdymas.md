@@ -44,3 +44,5 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 ***
 
 [Atsakymas](https://github.com/DonatasNoreika/projektai)
+
+[Antras variantas (Odoo 14.0)](https://github.com/DonatasNoreika/dn_projects.git)
