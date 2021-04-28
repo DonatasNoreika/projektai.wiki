@@ -128,7 +128,8 @@ openacademy.xml faile, sesijos formos aprašyme:
                 <header>
                     <button name="send_session_report" string="Send info to Instructor" type="object" class="oe_highlight" confirm="Send Session info to Instructor?"/>
 ```
-
+Kad laiškai būtų siunčiami, reikia Odoo susieti su savo veikiančia el. pašto dėžute (jei tai gmail, reikia nustatyti, kad leistų ją naudoti mažiau saugioms programoms). Čia tai, ką reikia nustatyti Odoo:
+[https://www.odoo.com/documentation/user/14.0/discuss/advanced/email_servers.html ](https://www.odoo.com/documentation/user/14.0/discuss/advanced/email_servers.html )
 
 # Užduotis
 * Tęsti kurti šio kurso programą:
