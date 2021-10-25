@@ -1,7 +1,7 @@
 # Temos iš oficialios dokumentacijos:
-[Standartiniai rodiniai (viewai)](https://www.odoo.com/documentation/14.0/howtos/backend.html#basic-views)
+[Standartiniai rodiniai (viewai)](https://www.odoo.com/documentation/15.0/howtos/backend.html#basic-views)
 
-[Ryšiai tarp modelių (objektų)](https://www.odoo.com/documentation/14.0/howtos/backend.html#relations-between-models)
+[Ryšiai tarp modelių (objektų)](https://www.odoo.com/documentation/15.0/howtos/backend.html#relations-between-models)
 
 # Užduotis
 1 Nusipiešti šio kurso programos duomenų bazės struktūrą (su SQL Power Architect).
