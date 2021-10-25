@@ -4,7 +4,7 @@
 [Ryšiai tarp modelių (objektų)](https://www.odoo.com/documentation/15.0/howtos/backend.html#relations-between-models)
 
 # Užduotis
-1 Nusipiešti šio kurso programos duomenų bazės struktūrą (su SQL Power Architect).
+1 Nusipiešti šio kurso programos duomenų bazės struktūrą (pvz. su SQL Power Architect).
 
 Tęsti kurti šio kurso programą:
 
