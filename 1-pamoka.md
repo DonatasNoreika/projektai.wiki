@@ -1,7 +1,7 @@
 ### Įžanga
 
 ### Diegimas
-[https://www.odoo.com/documentation/14.0/setup/install.html#id4](https://www.odoo.com/documentation/14.0/setup/install.html#id4)
+[https://www.odoo.com/documentation/15.0/administration/install/install.html](https://www.odoo.com/documentation/15.0/administration/install/install.html)
 
 2 diegimo būdai:
 * Instaliacinis failas (Packaged installer)
