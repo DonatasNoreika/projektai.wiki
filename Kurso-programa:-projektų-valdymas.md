@@ -31,7 +31,6 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 
 ### Partneris (paveldėtas modelis res.partner)
 * Į puslapį "Projektai" pridėti lauką projektai (ryšys su projekto objektu)
-
 * Pridėti meniu Projects/Meniu/Partners
 
 ### Darbuotojas (paveldėtas modelis hr.employee)
