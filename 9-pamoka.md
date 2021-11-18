@@ -4,7 +4,9 @@
 # Pastabos:
 prieš Odoo diegimą rašome:
 
+```linux
 sudo apt update && upgrade
+```
 
 # Užduotis
 Įdiegti šio kurso programą į lokalų arba viešą (dedikuotą) Linux serverį.
