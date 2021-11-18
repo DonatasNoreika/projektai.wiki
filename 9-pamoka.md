@@ -8,5 +8,14 @@ Prisijungiame prie serverio, prieš Odoo diegimą Linux konsolėje rašome:
 sudo apt update && apt upgrade
 ```
 
+Tada pagal dokumentaciją aukščiau:
+```linux
+sudo apt install postgresql -y
+
+wget -O - https://nightly.odoo.com/odoo.key | apt-key add -
+echo "deb http://nightly.odoo.com/13.0/nightly/deb/ ./" >> /etc/apt/sources.list.d/odoo.list
+apt-get update && apt-get install odoo
+```
+
 # Užduotis
 Įdiegti šio kurso programą į lokalų arba viešą (dedikuotą) Linux serverį.
