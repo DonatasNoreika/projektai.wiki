@@ -5,7 +5,7 @@
 Prisijungiame prie serverio, prieš Odoo diegimą Linux konsolėje rašome:
 
 ```linux
-sudo apt update && upgrade
+sudo apt update && apt upgrade
 ```
 
 # Užduotis
