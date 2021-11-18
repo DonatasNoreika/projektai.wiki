@@ -20,7 +20,7 @@ apt-get update && apt-get install odoo
 Visų pirma surandame odoo.conf failą:
 /etc/odoo/odoo.conf
 
-wkhtmltopdf diegimas:
+# wkhtmltopdf diegimas:
 
 https://www.candidroot.com/blog/our-candidroot-blog-1/post/how-to-install-odoo-15-on-ubuntu-20-04-lts-92
 
