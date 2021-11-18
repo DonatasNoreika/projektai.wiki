@@ -8,7 +8,7 @@ Prisijungiame prie serverio, prieš Odoo diegimą Linux konsolėje rašome:
 sudo apt update && apt upgrade
 ```
 
-Tada pagal dokumentaciją aukščiau:
+Tada vykdome žingsnius pagal dokumentaciją:
 ```linux
 sudo apt install postgresql -y
 
