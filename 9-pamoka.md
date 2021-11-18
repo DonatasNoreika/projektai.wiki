@@ -17,5 +17,8 @@ echo "deb http://nightly.odoo.com/15.0/nightly/deb/ ./" >> /etc/apt/sources.list
 apt-get update && apt-get install odoo
 ```
 
+Visų pirma surandame odoo.conf failą:
+/etc/odoo/odoo.conf
+
 # Užduotis
 Įdiegti šio kurso programą į lokalų arba viešą (dedikuotą) Linux serverį.
