@@ -2,7 +2,7 @@
 [Odoo diegimas Linux serveryje](https://www.odoo.com/documentation/15.0/administration/install/install.html)
 
 # Pastabos:
-prieš Odoo diegimą rašome:
+Prisijungiame prie serverio, prieš Odoo diegimą Linux konsolėje rašome:
 
 ```linux
 sudo apt update && upgrade
