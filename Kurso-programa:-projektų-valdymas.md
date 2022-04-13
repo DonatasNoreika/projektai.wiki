@@ -26,6 +26,7 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 * Pavadinimas
 * Projektas (ryšys su projekto objektu)
 * Statusas (selection laukas, pasirenkamos formos head)
+* Suma
 ### 
 * Galimybė atsispausdinti sąskaitą (PDF reportas)
 
