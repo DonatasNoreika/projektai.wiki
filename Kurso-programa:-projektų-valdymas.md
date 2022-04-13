@@ -35,7 +35,7 @@ Programa, skirta projektų valdymui. Leidžia įvesti projektus, jiems priskirtu
 * Pridėti meniu Projects/Meniu/Partners
 
 ### Darbuotojas (paveldėtas modelis hr.employee)
-* Į puslapį "Projektai" pridėti lauką projektai (ryšys su projekto objektu)
+* Į puslapį "Projektai" pridėti lauką darbuotojai (ryšys su hr.employee)
 * Į puslapį "Projektai" pridėti lauką vadovas (statusas, ar jis yra vadovas, ar ne)
 * Pridėti meniu Projects/Meniu/Employees
 
