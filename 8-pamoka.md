@@ -45,7 +45,7 @@ document_ids = fields.One2many('openacademy.document', 'course_id', string='Docu
 ```
 openacademy.py faile, failo gale:
 ```python
-class SessionDocument(models.Model):
+class CourseDocument(models.Model):
     _name = 'openacademy.document'
 
     name = fields.Char(string='Filename')
