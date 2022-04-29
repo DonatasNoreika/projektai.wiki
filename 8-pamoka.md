@@ -61,7 +61,7 @@ openacademy.xml faile, kurso formos aprašyme:
                                 <field name="document_ids" widget="one2many">
                                     <tree quick_create="true" editable="bottom">
                                         <field name="name"/>
-                                        <field name="file" filename="name"/>
+                                            <field name="file" filename="name" widget="binary"/>
                                         <field name="comment"/>
                                     </tree>
                                     <form>
