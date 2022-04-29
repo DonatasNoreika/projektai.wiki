@@ -21,7 +21,7 @@ openacademy.xml faile, sesijos formos aprašyme:
 ## Nuotraukos prisegimas ir atvaizdavimas
 openacademy.py faile, kurso modelio aprašyme:
 ```python
-image = fields.Binary("Image", attachment=True)
+image = fields.Image("Image", attachment=True)
 ```
 openacademy.xml faile, kurso formos aprašyme:
 ```xml
